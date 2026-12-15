@@ -51,3 +51,44 @@ Computer vision, data annotation, AI response evaluation, networking and cyberse
 
 ### Availability
 Open to suitable data annotation and AI training opportunities, subject to eligibility and work authorization.
+
+
+## Computer Vision Annotation Gallery
+
+The following samples demonstrate my practical
+bounding box annotation work using CVAT.
+
+### 1. Network Switch
+
+![Switch Annotation](screenshots/switch.webp.jpg)
+
+### 2. Router
+
+![Router Annotation](screenshots/router.webp.jpg)
+
+### 3. Server
+
+![Server Annotation](screenshots/server.webp.jpg)
+
+### 4. Laptop
+
+![Laptop Annotation](screenshots/laptop.webp.jpg)
+
+### 5. Network Cable
+
+![Network Cable Annotation](screenshots/network-cable.webp.jpg)
+
+## Download Project Dataset
+
+[Download COCO Annotation Dataset](IT_Equipment_Dataset_001_COCO.zip)
+
+## Project Tools
+
+- CVAT
+- COCO JSON
+- GitHub
+- Manual Quality Assurance
+
+---
+
+**BluGalaxy TechHub | Data Annotation Portfolio**
