@@ -53,30 +53,24 @@ Computer vision, data annotation, AI response evaluation, networking and cyberse
 Open to suitable data annotation and AI training opportunities, subject to eligibility and work authorization.
 
 
+
 ## Computer Vision Annotation Gallery
 
-The following samples demonstrate my practical
-bounding box annotation work using CVAT.
+### 1. Router
+![Router Annotation](screenshots/router.jpg)
 
-### 1. Network Switch
-
-![Switch Annotation](screenshots/switch.webp.jpg)
-
-### 2. Router
-
-![Router Annotation](screenshots/router.webp.jpg)
+### 2. Network Switch
+![Switch Annotation](screenshots/switch.jpg)
 
 ### 3. Server
-
-![Server Annotation](screenshots/server.webp.jpg)
+![Server Annotation](screenshots/server.jpg)
 
 ### 4. Laptop
-
-![Laptop Annotation](screenshots/laptop.webp.jpg)
+![Laptop Annotation](screenshots/laptop.jpg)
 
 ### 5. Network Cable
+![Network Cable Annotation](screenshots/network-cable.jpg)
 
-![Network Cable Annotation](screenshots/network-cable.webp.jpg)
 
 ## Download Project Dataset
 
